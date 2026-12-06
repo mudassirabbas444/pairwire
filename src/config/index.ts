@@ -4,7 +4,7 @@ import type { AuthenticationState, SocketConfig, WAVersion } from '../types'
 import { Browsers } from '../utils/browser-utils'
 import logger from '../utils/logger'
 
-const version = [2, 3000, 1056491763]
+const version = [2, 3000, 1057592915]
 
 export const UNAUTHORIZED_CODES = [401, 403, 419]
 

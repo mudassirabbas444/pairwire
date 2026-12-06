@@ -3,7 +3,7 @@ import { createHash, randomBytes } from 'crypto'
 import type Long from 'long'
 import { proto } from '../../WAProto/index.js'
 
-const pairwireVersion = [2, 3000, 1056491763]
+const pairwireVersion = [2, 3000, 1057592915]
 import type {
 	ConnectionState,
 	PairwireEventEmitter,
